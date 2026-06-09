@@ -1,0 +1,2 @@
+#!/bin/bash
+python train.py --checkpoint pretrained_checkpoint/sam_tss_l_textseg.pth --model-type vit_l --train_datasets textseg_train --val_datasets textseg_val --train_text_prompt_dir /workspace/detectron2/projects/PointRend/dataset/Textseg/train_gemini --val_text_prompt_dir /workspace/detectron2/projects/PointRend/dataset/Textseg/valid_gemini --debug_text_feed --debug_text_every 20 --text_encoder clip --text_mode progressive --output work_dirs/textseg_gemini/

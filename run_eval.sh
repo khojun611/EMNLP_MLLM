@@ -1,0 +1,2 @@
+#!/bin/bash
+python eval_textseg_test.py --checkpoint /workspace/Hi-SAM/work_dirs/all_style/TextSeg-val_best.pth --model-type vit_l --im-dir datasets/TextSeg/test_images --gt-dir datasets/TextSeg/test_gt --text-prompt-dir /workspace/detectron2/projects/PointRend/dataset/Textseg/test_txt --save-dir output/masks --save-text-attn-dir output/attn_maps_style --save-text-token-attn-dir output/token_attn --text-token-topk 12 --text-mode all_style

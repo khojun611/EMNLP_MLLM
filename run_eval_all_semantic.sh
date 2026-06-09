@@ -1,0 +1,2 @@
+#!/bin/bash
+python eval_textseg_test.py --checkpoint work_dirs/all_semantic/TextSeg-val_best.pth --model-type vit_l --im-dir datasets/TextSeg/test_images --gt-dir datasets/TextSeg/test_gt --text-prompt-dir /workspace/detectron2/projects/PointRend/dataset/Textseg/test_txt --save-dir output/all_semantic/masks --save-text-attn-dir output/all_semantic/attn_maps --save-text-token-attn-dir output/all_semantic/token_attn --text-token-topk 12 --text-encoder clip --text-mode all_semantic

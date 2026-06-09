@@ -1,0 +1,2 @@
+#!/bin/bash
+python train.py --checkpoint pretrained_checkpoint/sam_tss_l_totaltext.pth --model-type vit_l --train_datasets custom_totaltext_train --val_datasets custom_totaltext_test --train_text_prompt_dir /workspace/detectron2/projects/PointRend/dataset/total-text/Images/Train_gemini --val_text_prompt_dir /workspace/detectron2/projects/PointRend/dataset/total-text/Images/Test_gemini --debug_text_feed --debug_text_every 20 --text_encoder clip --text_mode progressive --output work_dirs/totaltext_gemini/

@@ -1,0 +1,2 @@
+#!/bin/bash
+python train.py --checkpoint pretrained_checkpoint/sam_tss_l_textseg.pth --model-type vit_l --train_datasets icdar13_train --val_datasets icdar13_test --train_text_prompt_dir /workspace/detectron2/projects/PointRend/dataset/icdar13_final/ICDAR13_train_gemini --val_text_prompt_dir /workspace/detectron2/projects/PointRend/dataset/icdar13_final/ICDAR_test_gemini --debug_text_feed --debug_text_every 20 --text_encoder clip --text_mode progressive --output work_dirs/icdar13_gemini/
